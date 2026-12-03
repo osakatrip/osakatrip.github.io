@@ -8,11 +8,11 @@
 
 :root {
   /* 主色（莫蘭迪灰藍） */
-  --main: #8fa3b3;        /* 裝飾：圓形箭頭、邊框、比例條 */
-  --main-btn: #5f7686;    /* 實心按鈕底色（白字看得清楚） */
-  --main-ink: #4f6574;    /* 灰藍色文字、連結 */
-  --main-soft: #bccad4;   /* Day 列的圓形箭頭 */
-  --main-wash: #eef2f5;   /* 淡灰藍底 */
+  --main: #7f9fbb;        /* 裝飾：圓形箭頭、邊框、比例條 */
+  --main-btn: #4f7393;    /* 實心按鈕底色（白字看得清楚） */
+  --main-ink: #3f6283;    /* 灰藍色文字、連結 */
+  --main-soft: #b4c8da;   /* Day 列的圓形箭頭 */
+  --main-wash: #eaf1f7;   /* 淡灰藍底 */
 
   /* 輔色（莫蘭迪奶茶） */
   --accent: #b09a86;      /* Day 01 這類大字 */
@@ -24,8 +24,8 @@
   --ink-3: #848b91;
   --line: #c9ced2;
   --line-soft: #e4e7ea;
-  --bar: #5c6770;         /* 捲動後出現的行程列 */
-  --to-top: #9aa6af;      /* 回到頂端按鈕 */
+  --bar: #4e6275;         /* 捲動後出現的行程列 */
+  --to-top: #8ea5ba;      /* 回到頂端按鈕 */
 
   --shadow: 5px 5px 15px rgba(40, 50, 60, 0.12);
   --serif: "Noto Serif TC", "Noto Serif", "Songti TC", serif;
@@ -230,7 +230,7 @@ button { font: inherit; }
   font: 500 17px/1.4 var(--sans); letter-spacing: 0.04em;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
 }
-.tour-bar__date { color: #c9d0d5; font-size: 14px; white-space: nowrap; }
+.tour-bar__date { color: #c6d3df; font-size: 14px; white-space: nowrap; }
 .tour-bar .btn-outline { margin-left: auto; }
 @media (max-width: 900px) {
   .tour-bar__title { font-size: 14px; }
@@ -248,8 +248,8 @@ button { font: inherit; }
 .photo--wide { aspect-ratio: 3 / 2; }
 .photo--empty {
   display: grid; place-items: center; padding: 16px; text-align: center;
-  background: repeating-linear-gradient(135deg, #f2f5f7 0 14px, #eaeff2 14px 28px);
-  border: 1px solid #dbe3e8;
+  background: repeating-linear-gradient(135deg, #eff4f9 0 14px, #e5edf5 14px 28px);
+  border: 1px solid #d3e0ec;
 }
 .photo__hint { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 14px; line-height: 1.5; color: var(--ink-3); }
 .photo__hint svg { width: 30px; height: 30px; color: var(--main); margin-bottom: 2px; }
@@ -258,7 +258,7 @@ button { font: inherit; }
 
 /* ---------- 區塊標題（左右細線） ---------- */
 .section { padding: 84px 0; }
-.section--wash { background: #f4f5f6; }
+.section--wash { background: #f1f5f9; }
 .section-title {
   display: flex; align-items: center; justify-content: center; gap: 28px;
   margin: 0 0 44px; text-align: center;
@@ -273,12 +273,12 @@ button { font: inherit; }
   display: flex; align-items: center;
   min-height: min(76vh, 700px);
   text-align: center; color: var(--ink);
-  background: linear-gradient(160deg, #e2e8ed 0%, #eff0ef 55%, #e8e2db 100%);
+  background: linear-gradient(160deg, #dce7f1 0%, #eff0ef 55%, #e8e2db 100%);
 }
 .hero::after {
   content: "OSAKA"; position: absolute; left: 50%; bottom: -0.18em; transform: translateX(-50%);
   font: 600 clamp(96px, 20vw, 280px)/1 var(--serif); letter-spacing: 0.22em;
-  color: rgba(95, 118, 134, 0.08); white-space: nowrap; pointer-events: none;
+  color: rgba(79, 115, 147, 0.08); white-space: nowrap; pointer-events: none;
 }
 .hero__media { position: absolute; inset: 0; }
 .hero__media img { width: 100%; height: 100%; object-fit: cover; }
@@ -337,7 +337,7 @@ button { font: inherit; }
 .season-switch__note { flex-basis: 100%; margin: 2px 0 0; text-align: center; font-size: 13.5px; color: var(--ink-3); }
 
 /* ---------- 服務亮點橫幅（對應吉光的「貼心服務」） ---------- */
-.service { background: var(--main-wash); border-top: 1px solid #dbe3e9; border-bottom: 1px solid #dbe3e9; }
+.service { background: var(--main-wash); border-top: 1px solid #d3e0ec; border-bottom: 1px solid #d3e0ec; }
 .service__inner { display: flex; align-items: center; justify-content: center; gap: 44px; padding-top: 34px; padding-bottom: 34px; }
 .service__title { display: flex; flex-direction: column; align-items: center; padding-right: 44px; border-right: 1px solid var(--main); }
 .service__title b { font: 700 30px/1.3 var(--serif); letter-spacing: 0.14em; color: var(--main-ink); }
@@ -475,7 +475,7 @@ button { font: inherit; }
 /* ---------- 內頁標題 ---------- */
 .page-head {
   padding: 56px 0 52px; text-align: center;
-  background: linear-gradient(160deg, #e5ebef 0%, #f1efec 70%);
+  background: linear-gradient(160deg, #e0e9f2 0%, #f1efec 70%);
 }
 .crumb { margin: 0 0 18px; font-size: 14px; color: var(--ink-3); }
 .crumb a { color: inherit; text-decoration: none; }
