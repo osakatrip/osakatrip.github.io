@@ -24,7 +24,7 @@
   --ink-3: #848b91;
   --line: #c9ced2;
   --line-soft: #e4e7ea;
-  --bar: #4e6275;         /* 捲動後出現的行程列 */
+  --bar: #edf3f8;         /* 捲動後出現的行程列（淺色） */
   --to-top: #8ea5ba;      /* 回到頂端按鈕 */
 
   --shadow: 5px 5px 15px rgba(40, 50, 60, 0.12);
@@ -220,7 +220,8 @@ button { font: inherit; }
 .tour-bar {
   position: fixed; left: 0; right: 0; z-index: 40;
   top: calc(var(--header-h) + env(safe-area-inset-top));
-  background: var(--bar); color: #fff;
+  background: var(--bar); color: var(--ink);
+  border-bottom: 1px solid #d3e0ec; box-shadow: 0 4px 12px rgba(60, 90, 120, 0.06);
   transform: translateY(-110%); visibility: hidden;
   transition: transform .25s ease, visibility .25s;
 }
@@ -230,7 +231,7 @@ button { font: inherit; }
   font: 500 17px/1.4 var(--sans); letter-spacing: 0.04em;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
 }
-.tour-bar__date { color: #c6d3df; font-size: 14px; white-space: nowrap; }
+.tour-bar__date { color: var(--ink-2); font-size: 14px; white-space: nowrap; }
 .tour-bar .btn-outline { margin-left: auto; }
 @media (max-width: 900px) {
   .tour-bar__title { font-size: 14px; }
